@@ -11,7 +11,6 @@
   <a href="https://kimhyo1.github.io/cv/"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
   <a href="https://kimhyo1.github.io/cv/resume.html"><img src="./assets/btn-resume.svg" height="40" alt="Resume"></a>
   <a href="mailto:kyish2001@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="Email"></a>
-  <a href="https://velog.io/@kyish2001"><img src="./assets/btn-velog.svg" height="40" alt="Velog"></a>
 </p>
 
 <br>
